@@ -1,0 +1,14 @@
+{
+  "name": "visujs-workspace",
+  "private": true,
+  "workspaces": [
+    "visujs",
+    "examples/*"
+  ],
+  "scripts": {
+    "build": "npm run build -w visujs",
+    "dev:package": "npm run dev -w visujs",
+    "typecheck": "npm run typecheck -w visujs",
+    "dev:example": "npm run dev -w vue-ssr-ts"
+  }
+}

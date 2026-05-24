@@ -1,0 +1,6 @@
+node_modules
+dist
+.visu
+.visujs
+*.log
+.DS_Store

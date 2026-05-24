@@ -1,0 +1,20 @@
+{
+  "name": "create-visujs",
+  "version": "0.2.0",
+  "description": "Scaffold a new VisuJS project — npm create visujs / pnpm create visujs",
+  "type": "module",
+  "license": "MIT",
+  "keywords": ["create-visujs", "visujs", "vue", "ssr", "scaffold"],
+  "bin": {
+    "create-visujs": "index.js"
+  },
+  "files": ["index.js", "template-vue-ts"],
+  "engines": {
+    "node": ">=18"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/visujs/visujs",
+    "directory": "create-visujs"
+  }
+}
